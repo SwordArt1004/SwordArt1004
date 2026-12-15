@@ -6,16 +6,6 @@ I am an **AI / Data Science graduate** from HUFLIT focused on building end-to-en
 - 📍 **Location:** Ho Chi Minh City, Vietnam
 
 
-### 📌 Featured Projects
-
-- **[Price-predict](https://github.com/SwordArt1004/Price-predict)** — *LLM Fine-Tuning & RAG*  
-  End-to-end e-commerce price prediction system benchmarking Linear Regression, Vector RAG, fine-tuned GPT-4o-mini, and 4-bit QLoRA fine-tuned Meta-Llama-3.1-8B on Amazon product metadata.
-
-- **[yolo-object-tracking](https://github.com/SwordArt1004/yolo-object-tracking)** — *Computer Vision*  
-  Real-time multi-object detection and tracking pipeline built with Python, YOLO11, and ByteTrack.
-
-- **[ocr-license-plate](https://github.com/SwordArt1004/ocr-license-plate)** — *Computer Vision & OCR*  
-  Automatic License Plate Recognition (ALPR) pipeline combining object detection and CRNN sequence recognition for license plate extraction.
 
 <!--
 **SwordArt1004/SwordArt1004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
