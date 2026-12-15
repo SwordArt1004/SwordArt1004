@@ -4,7 +4,7 @@ I am an **AI / Data Science graduate** from HUFLIT focused on building end-to-en
 
 - 🔭 **Core Focus:** Object Detection & Tracking, Optical Character Recognition (OCR), LLM Fine-Tuning (QLoRA/PEFT), and Retrieval-Augmented Generation (RAG).
 - 📍 **Location:** Ho Chi Minh City, Vietnam
-- 📫 **Reach me at:** [your-email@gmail.com](mailto:your-email@gmail.com) | [LinkedIn](https://linkedin.com/in/your-profile)
+
 
 ---
 
